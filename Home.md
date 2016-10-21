@@ -35,3 +35,5 @@ Il y a plusieurs avantages à cela : on peut exécuter tous les modules sur son 
 Ainsi, voilà à quoi ressemble l'architecture lorsque qu'aucun dispositif technique n'est connecté à l'ordinateur : 
 
 ![archi5](https://raw.githubusercontent.com/utcoupe/coupe17/wiki_images/archi5.png)
+
+On remarque que l'IA et le Webclient sont inchangés : ils ne sont pas au courant qu'ils communiquent avec des clients fake... C'est le but !
