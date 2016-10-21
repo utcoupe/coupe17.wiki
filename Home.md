@@ -3,7 +3,7 @@
 >Recueillir l’héritage  
 >Qui vient du fond des âges
 
-[Hakuna Matata](https://www.youtube.com/watch?v=w9u21s1wuok)
+[©](https://www.youtube.com/watch?v=w9u21s1wuok)
 
 # Architecture logicielle
 
