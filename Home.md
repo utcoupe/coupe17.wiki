@@ -25,7 +25,7 @@ Toutes ces règles donnent l'architecture actuelle. Chaque module est détaillé
 
 ![archi4](https://raw.githubusercontent.com/utcoupe/coupe17/wiki_images/archi4.png)
 
-# Justification
+## Justification
 
 L'organisation en module permet de travailler séparément sur des aspects différents du projet. Comme chaque module a son rôle bien défini, les autres peuvent se baser dessus avant même que celui-ci soit fonctionnel. Les modules peuvent également être améliorés en toute indépendance. Ils produiront ainsi des sorties de meilleure qualité.
 
